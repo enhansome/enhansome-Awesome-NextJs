@@ -47,7 +47,7 @@
                 "open_issues": 316,
                 "owner": "vercel",
                 "repo": "examples",
-                "stars": 5174,
+                "stars": 5175,
                 "topics": [
                   "examples",
                   "nextjs",
@@ -79,7 +79,7 @@
                 "open_issues": 141,
                 "owner": "t3-oss",
                 "repo": "create-t3-app",
-                "stars": 29262,
+                "stars": 29260,
                 "topics": [
                   "cli",
                   "create-t3-app",
@@ -109,8 +109,8 @@
                 "id": 248576068,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:31:01Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-28T17:54:19Z",
+                "open_issues": 7,
                 "owner": "jpedroschmitz",
                 "repo": "typescript-nextjs-starter",
                 "stars": 1425,
@@ -141,7 +141,7 @@
                 "open_issues": 1,
                 "owner": "agustinusnathaniel",
                 "repo": "nextarter-chakra",
-                "stars": 837,
+                "stars": 836,
                 "topics": [
                   "boilerplate",
                   "boilerplate-template",
@@ -781,7 +781,7 @@
                 "open_issues": 4,
                 "owner": "ixartz",
                 "repo": "Next-js-Boilerplate",
-                "stars": 13100,
+                "stars": 13101,
                 "topics": [
                   "boilerplate",
                   "boilerplate-code",
@@ -823,7 +823,7 @@
                 "open_issues": 3,
                 "owner": "theodorusclarence",
                 "repo": "ts-nextjs-tailwind-starter",
-                "stars": 3401,
+                "stars": 3400,
                 "topics": [
                   "absolute-imports",
                   "boilerplate",
@@ -1150,7 +1150,7 @@
                 "open_issues": 26,
                 "owner": "hygraph",
                 "repo": "hygraph-examples",
-                "stars": 617,
+                "stars": 616,
                 "topics": [
                   "apollo-server",
                   "gatsby",
@@ -1183,7 +1183,7 @@
                 "open_issues": 26,
                 "owner": "hygraph",
                 "repo": "hygraph-examples",
-                "stars": 617,
+                "stars": 616,
                 "topics": [
                   "apollo-server",
                   "gatsby",
@@ -1216,7 +1216,7 @@
                 "open_issues": 26,
                 "owner": "hygraph",
                 "repo": "hygraph-examples",
-                "stars": 617,
+                "stars": 616,
                 "topics": [
                   "apollo-server",
                   "gatsby",
@@ -1249,7 +1249,7 @@
                 "open_issues": 26,
                 "owner": "hygraph",
                 "repo": "hygraph-examples",
-                "stars": 617,
+                "stars": 616,
                 "topics": [
                   "apollo-server",
                   "gatsby",
@@ -1282,7 +1282,7 @@
                 "open_issues": 26,
                 "owner": "hygraph",
                 "repo": "hygraph-examples",
-                "stars": 617,
+                "stars": 616,
                 "topics": [
                   "apollo-server",
                   "gatsby",
@@ -1477,7 +1477,7 @@
                 "open_issues": 4,
                 "owner": "mirshko",
                 "repo": "next-web3-boilerplate",
-                "stars": 607,
+                "stars": 606,
                 "topics": [
                   "dapp",
                   "ethereum-dapp",
@@ -1745,7 +1745,7 @@
                 "open_issues": 43,
                 "owner": "Blazity",
                 "repo": "next-saas-starter",
-                "stars": 1705,
+                "stars": 1707,
                 "topics": [
                   "hacktoberfest",
                   "jamstack",
@@ -1787,7 +1787,7 @@
                 "open_issues": 6,
                 "owner": "NextJSTemplates",
                 "repo": "startup-nextjs",
-                "stars": 1686,
+                "stars": 1687,
                 "topics": [
                   "business",
                   "free",
@@ -1859,7 +1859,7 @@
                 "open_issues": 5,
                 "owner": "gmpetrov",
                 "repo": "ultimate-saas-ts",
-                "stars": 1278,
+                "stars": 1277,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:37.871Z"
@@ -2138,7 +2138,7 @@
                 "open_issues": 132,
                 "owner": "vercel",
                 "repo": "swr-site",
-                "stars": 512,
+                "stars": 513,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:37.871Z"
@@ -2312,7 +2312,7 @@
                 "open_issues": 86,
                 "owner": "timlrx",
                 "repo": "tailwind-nextjs-starter-blog",
-                "stars": 10556,
+                "stars": 10554,
                 "topics": [
                   "blogging",
                   "demo-blog",
@@ -2759,7 +2759,7 @@
                 "open_issues": 16,
                 "owner": "saleor",
                 "repo": "storefront",
-                "stars": 1654,
+                "stars": 1653,
                 "topics": [
                   "cache-components",
                   "cart",
@@ -2829,8 +2829,8 @@
                 "homepage": "http://demo.headlessdropshipping.com",
                 "id": 350874478,
                 "language": "TypeScript",
-                "license": null,
-                "last_commit": "2026-11-25T21:56:09Z",
+                "license": "MIT",
+                "last_commit": "2026-11-28T20:15:15Z",
                 "open_issues": 3,
                 "owner": "notrab",
                 "repo": "headless-dropshipping-starter",
@@ -3347,7 +3347,7 @@
                 "open_issues": 27,
                 "owner": "ijjk",
                 "repo": "notion-blog",
-                "stars": 3854,
+                "stars": 3853,
                 "topics": [
                   "nextjs",
                   "notion",
@@ -3441,7 +3441,7 @@
             "open_issues": 139,
             "owner": "shadowwalker",
             "repo": "next-pwa",
-            "stars": 4076,
+            "stars": 4077,
             "topics": [
               "cache",
               "nextjs",
@@ -3703,7 +3703,7 @@
             "id": 287864265,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T17:02:11Z",
+            "last_commit": "2026-11-28T06:40:09Z",
             "open_issues": 7,
             "owner": "ricokahler",
             "repo": "next-data-hooks",
@@ -4010,7 +4010,7 @@
             "id": 465092890,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-25T21:59:31Z",
+            "last_commit": "2026-11-28T03:01:54Z",
             "open_issues": 14,
             "owner": "Blazity",
             "repo": "next-image-proxy",
@@ -4149,7 +4149,7 @@
             "open_issues": 48,
             "owner": "AykutSarac",
             "repo": "jsoncrack.com",
-            "stars": 44624,
+            "stars": 44631,
             "topics": [
               "csv",
               "diagrams",
@@ -4180,7 +4180,7 @@
             "open_issues": 17,
             "owner": "chakra-ui",
             "repo": "chakra-ui",
-            "stars": 40752,
+            "stars": 40756,
             "topics": [
               "a11y",
               "accessible",
@@ -4218,7 +4218,7 @@
             "open_issues": 94,
             "owner": "blitz-js",
             "repo": "blitz",
-            "stars": 14113,
+            "stars": 14112,
             "topics": [
               "blitz",
               "blitzjs",
@@ -4251,7 +4251,7 @@
             "open_issues": 1,
             "owner": "leerob",
             "repo": "next-mdx-blog",
-            "stars": 7576,
+            "stars": 7575,
             "topics": [
               "blog",
               "mdx",
@@ -4280,7 +4280,7 @@
             "open_issues": 0,
             "owner": "Mayandev",
             "repo": "notion-avatar",
-            "stars": 3232,
+            "stars": 3231,
             "topics": [
               "ai",
               "avatar",
@@ -4306,7 +4306,7 @@
             "open_issues": 0,
             "owner": "hauptrolle",
             "repo": "chakra-templates",
-            "stars": 1522,
+            "stars": 1521,
             "topics": [
               "chakra-templates",
               "chakra-ui",
@@ -4334,7 +4334,7 @@
             "open_issues": 27,
             "owner": "skillrecordings",
             "repo": "egghead-next",
-            "stars": 1452,
+            "stars": 1451,
             "topics": [
               "cypress",
               "egghead",
@@ -4364,7 +4364,7 @@
             "open_issues": 0,
             "owner": "AkashRajpurohit",
             "repo": "howtoprofessionallysay",
-            "stars": 1279,
+            "stars": 1278,
             "topics": [
               "cloudflare-pages",
               "howtoprofessionallysay",
@@ -4413,8 +4413,8 @@
             "id": 76222279,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:53:55Z",
-            "open_issues": 73,
+            "last_commit": "2026-11-28T18:00:54Z",
+            "open_issues": 74,
             "owner": "opencollective",
             "repo": "opencollective-frontend",
             "stars": 899,
@@ -4461,11 +4461,11 @@
             "id": 213017751,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T12:58:05Z",
+            "last_commit": "2026-11-28T16:55:50Z",
             "open_issues": 3,
             "owner": "wirtzdan",
             "repo": "website",
-            "stars": 549,
+            "stars": 548,
             "topics": [
               "airtable",
               "airtable-api",
@@ -4525,7 +4525,7 @@
             "open_issues": 1,
             "owner": "ghoshnirmalya",
             "repo": "nirmalyaghosh.com",
-            "stars": 294,
+            "stars": 293,
             "topics": [
               "boilerplate",
               "chakra-ui",
@@ -5088,7 +5088,7 @@
             "open_issues": 13,
             "owner": "timlrx",
             "repo": "pliny",
-            "stars": 341,
+            "stars": 340,
             "topics": []
           },
           "first_seen": "2026-08-28T04:55:37.871Z"
@@ -5521,7 +5521,7 @@
             "open_issues": 610,
             "owner": "nextauthjs",
             "repo": "next-auth",
-            "stars": 28390,
+            "stars": 28393,
             "topics": [
               "auth",
               "authentication",
@@ -5561,7 +5561,7 @@
             "open_issues": 313,
             "owner": "serverless-nextjs",
             "repo": "serverless-next.js",
-            "stars": 4459,
+            "stars": 4458,
             "topics": [
               "api-gateway",
               "aws",
@@ -5709,7 +5709,7 @@
             "open_issues": 3,
             "owner": "wpengine",
             "repo": "faustjs",
-            "stars": 1607,
+            "stars": 1606,
             "topics": [
               "composable-architecture",
               "hacktoberfest",
@@ -5740,7 +5740,7 @@
             "open_issues": 41,
             "owner": "dabit3",
             "repo": "polygon-ethereum-nextjs-marketplace",
-            "stars": 1321,
+            "stars": 1320,
             "topics": []
           },
           "first_seen": "2026-08-28T04:55:37.871Z"
@@ -5793,7 +5793,7 @@
             "open_issues": 3,
             "owner": "elmasse",
             "repo": "nextein",
-            "stars": 887,
+            "stars": 886,
             "topics": [
               "blog-engine",
               "frontmatter",
@@ -5941,7 +5941,7 @@
             "open_issues": 0,
             "owner": "G3root",
             "repo": "nextjs-dapp-starter-ts",
-            "stars": 234,
+            "stars": 233,
             "topics": [
               "dapp",
               "ethereum",
@@ -6181,7 +6181,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:58:36.102Z",
+    "last_updated": "2026-11-29T01:41:49.774Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome things related to NextJs.",
