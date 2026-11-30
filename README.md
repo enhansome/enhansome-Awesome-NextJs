@@ -20,8 +20,8 @@
 
 #### starter
 
-* [t3 app](https://github.com/t3-oss/create-t3-app) ⭐ 29,260 | 🐛 141 | 🌐 TypeScript | 📅 2025-12-13 - [website](https://create.t3.gg/) `The best way to start a full-stack, typesafe Next.js app`
-* [typescript-nextjs-starter](https://github.com/jpedroschmitz/typescript-nextjs-starter) ⭐ 1,425 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-28 - [demo](https://next-ts.joaopedro.dev/)
+* [t3 app](https://github.com/t3-oss/create-t3-app) ⭐ 29,252 | 🐛 141 | 🌐 TypeScript | 📅 2025-12-13 - [website](https://create.t3.gg/) `The best way to start a full-stack, typesafe Next.js app`
+* [typescript-nextjs-starter](https://github.com/jpedroschmitz/typescript-nextjs-starter) ⭐ 1,425 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29 - [demo](https://next-ts.joaopedro.dev/)
 * [nextarter-chakra](https://github.com/sozonome/nextarter-chakra) ⭐ 836 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-16 - [demo](https://nextarter-chakra.sznm.dev/)
 * [nextjs-starter](https://github.com/pbteja1998/nextjs-starter) ⭐ 452 | 🐛 2 | 🌐 JavaScript | 📅 2021-09-01 - [demo](https://next-starter.bhanuteja.dev/) `A starter project for next js with authentication - Contains React 17 + Typescript + Tailwind CSS 2 + React Query 3 + GitHub Auth + LinkedIn Auth + Password-less Auth + Fauna DB + ESLint + Prettier + Husky`
 * [nextjs-redux-starter](https://github.com/CodementorIO/nextjs-redux-starter) ⭐ 373 | 🐛 25 | 🌐 JavaScript | 📅 2022-12-10 - [demo](https://nextjs-redux-starter.vercel.app/)
@@ -34,7 +34,7 @@
 * [muxt-ts](https://github.com/hajhosein/muxt-ts) ⭐ 62 | 🐛 1 | 🌐 TypeScript | 📅 2023-10-29 - [demo](http://muxt-ts.vercel.app/) `A NextJs + MUI v5 + Typescript starter to start your project faster with no pain`
 * [nextjs-with-aos-example](https://github.com/BrunoS3D/nextjs-with-aos-example) ⭐ 56 | 🐛 1 | 🌐 TypeScript | 📅 2024-01-11 - [demo](https://nextjs-with-aos-example.vercel.app/)
 * [nextjs-with-locomotive-scroll-example](https://github.com/BrunoS3D/nextjs-with-locomotive-scroll-example) ⭐ 52 | 🐛 2 | 🌐 TypeScript | 📅 2021-12-29 - [demo](https://nextjs-with-locomotive-scroll-example.vercel.app/)
-* [next-sass-starter](https://github.com/colbyfayock/next-sass-starter) ⭐ 46 | 🐛 0 | 🌐 JavaScript | 📅 2021-02-24 - [demo](https://next-sass-starter.vercel.app/)
+* [next-sass-starter](https://github.com/colbyfayock/next-sass-starter) ⭐ 47 | 🐛 0 | 🌐 JavaScript | 📅 2021-02-24 - [demo](https://next-sass-starter.vercel.app/)
 * [next-netlify-portfolio-starter](https://github.com/cassidoo/next-netlify-portfolio-starter) ⭐ 30 | 🐛 6 | 🌐 JavaScript | 📅 2023-01-07 - [demo](https://next-portfolio-starter.netlify.app/)
 * [muxt](https://github.com/hajhosein/muxt) ⭐ 29 | 🐛 0 | 🌐 JavaScript | 📅 2022-09-02 `A Next.js + MUI v5 starter to start your project faster`
 * [next.js-tailwindcss-template](https://github.com/imadatyatalah/next.js-tailwindcss-template) ⭐ 21 | 🐛 0 | 🌐 TypeScript | 📅 2024-07-13 - [demo](https://next-js-tailwindcss-template.vercel.app/)
@@ -42,7 +42,7 @@
 * [next-project-starter](https://github.com/johnpolacek/next-project-starter) ⭐ 17 | 🐛 18 | 🌐 JavaScript | 📅 2023-01-07 - [demo](https://project-starter.vercel.app/)
 * [Next.js on Lambda via Serverless demo](https://github.com/FormidableLabs/nextjs-serverless-demo) ⭐ 9 | 🐛 10 | 🌐 JavaScript | 📅 2025-09-03 - [demo](https://nextjs-sls-sandbox.formidable.dev/blog)
 * [next-cache-effective-pages](https://github.com/bmstefanski/next-cache-effective-pages) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2021-08-11 - [demo](https://next-cache-effective-pages.vercel.app/test.txt?userId=42)
-* [react-next-starter](https://github.com/KASTINpl/react-next-starter) ⭐ 8 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-25 - [demo](https://react-next-starter.vercel.app/)
+* [react-next-starter](https://github.com/KASTINpl/react-next-starter) ⭐ 8 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30 - [demo](https://react-next-starter.vercel.app/)
 * [next-lotus-starter](https://github.com/ayuhito/next-lotus-starter) ⚠️ Archived - [demo](https://next-lotus-starter.vercel.app/)
 * [nextjs-12](https://github.com/BrunoS3D/nextjs-12) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2021-10-26 - [demo](https://12nextjs.vercel.app/)
 * [use-next-blurhash-hook-example](https://github.com/BrunoS3D/use-next-blurhash-hook-example) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2022-01-07 - [demo](https://use-next-blurhash.vercel.app/) ++
@@ -51,7 +51,7 @@
 #### starter + tailwind
 
 * [Boilerplate and Starter](https://github.com/ixartz/Next-js-Boilerplate) ⭐ 13,101 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-19 - [demo](https://creativedesignsguru.com/demo/Nextjs-Boilerplate/)
-* [ts-nextjs-tailwind-starter](https://github.com/theodorusclarence/ts-nextjs-tailwind-starter) ⭐ 3,400 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-16 - [demo](https://tsnext-tw.thcl.dev/)
+* [ts-nextjs-tailwind-starter](https://github.com/theodorusclarence/ts-nextjs-tailwind-starter) ⭐ 3,399 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-29 - [demo](https://tsnext-tw.thcl.dev/)
 * [Next.js Starter Tailwind](https://github.com/taylorbryant/next-starter-tailwind) ⭐ 359 | 🐛 0 | 🌐 JavaScript | 📅 2023-04-27 - [demo](https://next-starter-tailwind.taylorbryant.dev/)
 * [next-app-starter](https://github.com/jellydn/next-app-starter) ⭐ 282 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-28 - [demo](https://next-app-starter.vercel.app/)
 * [next-fullstack-starter](https://github.com/egoist/next-fullstack-starter) ⭐ 210 | 🐛 16 | 🌐 TypeScript | 📅 2023-10-25 - `Next.js + Prisma + TailwindCSS + (Type-)GraphQL`
@@ -98,7 +98,7 @@
 
 #### starter + MongoDB
 
-* [nextjs-mongodb-app](https://github.com/hoangvvo/nextjs-mongodb-app) ⭐ 1,560 | 🐛 23 | 🌐 JavaScript | 📅 2024-03-20 - [demo](https://nextjs-mongodb.vercel.app/)
+* [nextjs-mongodb-app](https://github.com/hoangvvo/nextjs-mongodb-app) ⭐ 1,561 | 🐛 23 | 🌐 JavaScript | 📅 2024-03-20 - [demo](https://nextjs-mongodb.vercel.app/)
 
 #### starter + PWA
 
@@ -108,7 +108,7 @@
 #### starter + web3
 
 * [next-web3-boilerplate](https://github.com/mirshko/next-web3-boilerplate) ⚠️ Archived - [demo](https://next-web3-boilerplate.mirshko.dev/) `Slightly opinionated Next.js Web3 boilerplate built on ethers, web3-react, Typechain, and SWR.`
-* [solidity-nextjs-starter](https://github.com/tomhirst/solidity-nextjs-starter) ⭐ 355 | 🐛 0 | 🌐 TypeScript | 📅 2024-04-04 `A full-stack dApp starter built on Ethereum (Solidity) with Next.js (React)`
+* [solidity-nextjs-starter](https://github.com/tomhirst/solidity-nextjs-starter) ⭐ 354 | 🐛 0 | 🌐 TypeScript | 📅 2024-04-04 `A full-stack dApp starter built on Ethereum (Solidity) with Next.js (React)`
 * [web3-starter](https://github.com/nickytonline/web3-starter) ⚠️ Archived
 
 #### starter + Nextein
@@ -125,7 +125,7 @@
 
 #### templates
 
-* [Taxonomy](https://github.com/shadcn/taxonomy) ⭐ 19,290 | 🐛 215 | 🌐 TypeScript | 📅 2026-04-20 - [demo](https://tx.shadcn.com/)
+* [Taxonomy](https://github.com/shadcn/taxonomy) ⭐ 19,287 | 🐛 215 | 🌐 TypeScript | 📅 2026-04-20 - [demo](https://tx.shadcn.com/)
 * [nextra](https://github.com/shuding/nextra) ⭐ 13,954 | 🐛 321 | 🌐 TypeScript | 📅 2026-07-31 - [demo](https://nextra.vercel.app/)
 * [next-saas-starter](https://github.com/Blazity/next-saas-starter) ⭐ 1,707 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-25 - [demo](https://next-saas-starter-ashy.vercel.app/)
 * [Startup - Free Next.js Startup Website Template](https://github.com/NextJSTemplates/startup-nextjs) ⭐ 1,687 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-18 - [demo](https://startup.nextjstemplates.com/)
@@ -219,13 +219,13 @@
 
 #### Nextjs + Notion
 
-* [nextjs-notion-starter-kit](https://github.com/transitive-bullshit/nextjs-notion-starter-kit) ⭐ 7,041 | 🐛 155 | 🌐 TypeScript | 📅 2026-10-18 - [demo](https://nextjs-notion-starter-kit.transitivebullsh.it/)
+* [nextjs-notion-starter-kit](https://github.com/transitive-bullshit/nextjs-notion-starter-kit) ⭐ 7,040 | 🐛 155 | 🌐 TypeScript | 📅 2026-10-18 - [demo](https://nextjs-notion-starter-kit.transitivebullsh.it/)
 * [notion-blog](https://github.com/ijjk/notion-blog) ⭐ 3,853 | 🐛 27 | 🌐 TypeScript | 📅 2024-04-08 - [demo](https://notion-blog.vercel.app/)
 
 ## Nextjs Plugins
 
 * [next-seo](https://github.com/garmeeh/next-seo) ⭐ 8,546 | 🐛 9 | 🌐 TypeScript | 📅 2026-07-29 - `Next SEO is a plug in that makes managing your SEO easier in Next.js projects.`
-* [next-themes](https://github.com/pacocoursey/next-themes) ⭐ 6,352 | 🐛 72 | 🌐 TypeScript | 📅 2026-02-25 - [demo](https://next-themes-example.vercel.app/) - `Perfect Next.js dark mode in 2 lines of code. Support System preference and any other theme with no flashing`
+* [next-themes](https://github.com/pacocoursey/next-themes) ⭐ 6,354 | 🐛 72 | 🌐 TypeScript | 📅 2026-02-25 - [demo](https://next-themes-example.vercel.app/) - `Perfect Next.js dark mode in 2 lines of code. Support System preference and any other theme with no flashing`
 * [next-pwa](https://github.com/shadowwalker/next-pwa) ⭐ 4,077 | 🐛 139 | 🌐 JavaScript | 📅 2024-07-27 - `Zero config PWA plugin for Next.js, with workbox `
 * [next-sitemap](https://github.com/iamvishnusankar/next-sitemap) ⭐ 3,750 | 🐛 8 | 🌐 TypeScript | 📅 2026-05-13 - [how to](https://www.iamvishnusankar.com/blogs/how-to-generate-sitemap-for-nextjs-projects/) `Sitemap generator for next.js. Generate sitemap(s) and robots.txt for all static/pre-rendered/dynamic/server-side pages.`
 * [next-mdx-remote](https://github.com/hashicorp/next-mdx-remote) ⚠️ Archived - `Load mdx content from anywhere through getStaticProps in next.js` ++
@@ -236,14 +236,14 @@
 * [css-in-js](https://github.com/andreipfeiffer/css-in-js) ⭐ 854 | 🐛 4 | 🌐 TypeScript | 📅 2022-10-26 `A thorough analysis of all the current CSS-in-JS solutions with SSR & TypeScript support for Next.js`
 * [nextjs-progressbar](https://github.com/apal21/nextjs-progressbar) ⭐ 789 | 🐛 12 | 🌐 TypeScript | 📅 2024-03-18 - [demo](https://demo-nextjs-progressbar.vercel.app/) - [documentatios](https://gosink.in/next-js-make-your-own-progress-bar-indicator-component-easily/) ++
 * [cookies-next](https://github.com/andreizanik/cookies-next) ⭐ 764 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-27 `Getting, setting and removing cookies on both client and server with next.js `
-* [next-data-hooks](https://github.com/ricokahler/next-data-hooks) ⭐ 713 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-28 - [example](https://github.com/ricokahler/next-data-hooks/tree/main/examples/next-data-hooks-example) ⭐ 713 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-28 `Use `getStaticProps`/`getServerSideProps` as react-hooks`
+* [next-data-hooks](https://github.com/ricokahler/next-data-hooks) ⭐ 713 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29 - [example](https://github.com/ricokahler/next-data-hooks/tree/main/examples/next-data-hooks-example) ⭐ 713 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29 `Use `getStaticProps`/`getServerSideProps` as react-hooks`
 * [next-page-tester](https://github.com/next-page-tester/next-page-tester) ⭐ 616 | 🐛 18 | 🌐 TypeScript | 📅 2022-07-03 - [example](https://github.com/next-page-tester/next-page-tester/tree/master/examples) ⭐ 616 | 🐛 18 | 🌐 TypeScript | 📅 2022-07-03
 * [Next.js + MDX Enhanced](https://github.com/hashicorp/next-mdx-enhanced) ⚠️ Archived
 * [next-api-decorators](https://github.com/storyofams/next-api-decorators) ⭐ 430 | 🐛 27 | 🌐 TypeScript | 📅 2024-04-05 - [documentation](https://next-api-decorators.vercel.app/)
 * [next-unused](https://github.com/pacocoursey/next-unused) ⚠️ Archived - `Find unused files in your Next.js projects`
 * [mdnext](https://github.com/domitriusclark/mdnext) ⭐ 321 | 🐛 14 | 🌐 JavaScript | 📅 2023-01-07 `The opinionated ecosystem for MDX powered NextJS apps for blogs, documentation, and more.`
 * [mdx-embed](https://github.com/PaulieScanlon/mdx-embed) ⭐ 295 | 🐛 23 | 🌐 TypeScript | 📅 2024-08-08 - `Embed 3rd party media content in MDX - no import required` ++ - [documentation](https://www.mdx-embed.com/)
-* [next-plugin-preval](https://github.com/ricokahler/next-plugin-preval) ⭐ 253 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-28 `Pre-evaluate async functions during builds and import them like JSON`
+* [next-plugin-preval](https://github.com/ricokahler/next-plugin-preval) ⭐ 253 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-29 `Pre-evaluate async functions during builds and import them like JSON`
 * [next-api-og-image](https://github.com/neg4n/next-api-og-image) ⭐ 221 | 🐛 8 | 🌐 TypeScript | 📅 2022-09-24 - ` Easy way to generate open-graph images dynamically in HTML or React using Next.js API Routes. Suitable for serverless environment.`
 * [next-dark-mode](https://github.com/xeoneux/next-dark-mode) ⭐ 216 | 🐛 4 | 🌐 TypeScript | 📅 2023-01-08 - [demo](https://next-dark-mode.vercel.app/)
 * [nextjs-redirect](https://github.com/pablopunk/nextjs-redirect) ⭐ 143 | 🐛 2 | 🌐 JavaScript | 📅 2026-07-05 - [website](https://pablopunk.github.io/nextjs-redirect/)
@@ -256,16 +256,16 @@
 
 ## Build with Nextjs
 
-* [jsonvisio.com](https://github.com/AykutSarac/jsonvisio.com) ⭐ 44,631 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-25 - [website](https://jsonvisio.com/)
-* [chakra-ui](https://github.com/chakra-ui/chakra-ui) ⭐ 40,756 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-25 - [website](https://chakra-ui.com/)
-* [blitz](https://github.com/blitz-js/blitz) ⭐ 14,112 | 🐛 94 | 🌐 TypeScript | 📅 2025-11-21 - [website](https://blitzjs.com/)
-* [leerob.io](https://github.com/leerob/leerob.io) ⭐ 7,575 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-16 - [website](https://leerob.io/)
-* [notion-avatar](https://github.com/Mayandev/notion-avatar) ⭐ 3,231 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-30 - [website](https://notion-avatar.vercel.app/)
+* [jsonvisio.com](https://github.com/AykutSarac/jsonvisio.com) ⭐ 44,633 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-25 - [website](https://jsonvisio.com/)
+* [chakra-ui](https://github.com/chakra-ui/chakra-ui) ⭐ 40,762 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-30 - [website](https://chakra-ui.com/)
+* [blitz](https://github.com/blitz-js/blitz) ⭐ 14,116 | 🐛 94 | 🌐 TypeScript | 📅 2025-11-21 - [website](https://blitzjs.com/)
+* [leerob.io](https://github.com/leerob/leerob.io) ⭐ 7,573 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-16 - [website](https://leerob.io/)
+* [notion-avatar](https://github.com/Mayandev/notion-avatar) ⭐ 3,232 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-30 - [website](https://notion-avatar.vercel.app/)
 * [chakra-templates](https://github.com/hauptrolle/chakra-templates) ⚠️ Archived - [website](https://chakra-templates.dev/)
-* [egghead-next](https://github.com/eggheadio/egghead-next) ⭐ 1,451 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-27 - [website](https://egghead.io/)
+* [egghead-next](https://github.com/eggheadio/egghead-next) ⭐ 1,451 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-29 - [website](https://egghead.io/)
 * [howtoprofessionallysay](https://github.com/AkashRajpurohit/howtoprofessionallysay) ⭐ 1,278 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-05 - [website](https://howtoprofessionallysay.akashrajpurohit.com/)
 * [heroicons](https://github.com/zaydek/heroicons.dev) ⭐ 1,235 | 🐛 4 | 🌐 TypeScript | 📅 2023-12-19 - [website](https://heroicons.dev/)
-* [opencollective-frontend](https://github.com/opencollective/opencollective-frontend) ⭐ 899 | 🐛 74 | 🌐 TypeScript | 📅 2026-11-28 - [website](https://opencollective.com/)
+* [opencollective-frontend](https://github.com/opencollective/opencollective-frontend) ⭐ 899 | 🐛 80 | 🌐 TypeScript | 📅 2026-11-29 - [website](https://opencollective.com/)
 * [blog.maximeheckel.com](https://github.com/MaximeHeckel/blog.maximeheckel.com) ⭐ 751 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-25 - [website](https://blog.maximeheckel.com/)
 * [danielwirtz.com](https://github.com/wirtzdan/website) ⭐ 548 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-28 - [website](https://danielwirtz.com/)
 * [chakra-ui docs](https://github.com/chakra-ui/chakra-ui-docs) ⚠️ Archived
@@ -299,7 +299,7 @@
 * [next-runtime](https://github.com/smeijer/next-runtime) ⭐ 582 | 🐛 11 | 🌐 TypeScript | 📅 2026-03-17 - [documentation](https://next-runtime.meijer.ws/getting-started/1-introduction)
 * [nextjs-preact-demo](https://github.com/developit/nextjs-preact-demo) ⭐ 380 | 🐛 4 | 🌐 JavaScript | 📅 2020-11-02 - [website](https://nextjs-preact.now.sh/)
 * [krabs](https://github.com/micheleriva/krabs) ⚠️ Archived - `Express.js/Fastify middleware and virtual host for multi-tenant Next.js applications`
-* [trello-clone](https://github.com/knowankit/trello-clone) ⭐ 357 | 🐛 11 | 🌐 TypeScript | 📅 2026-06-30 - [website](https://trello-clone-one.vercel.app/)
+* [trello-clone](https://github.com/knowankit/trello-clone) ⭐ 356 | 🐛 11 | 🌐 TypeScript | 📅 2026-06-30 - [website](https://trello-clone-one.vercel.app/)
 * [pliny](https://github.com/timlrx/pliny) ⭐ 340 | 🐛 13 | 🌐 TypeScript | 📅 2025-02-08 `Create content heavy websites with ease - built on next.js, contentlayer and tailwindcss`
 * [next-advanced-apollo-starter](https://github.com/borisowsky/next-advanced-apollo-starter) ⭐ 274 | 🐛 4 | 🌐 TypeScript | 📅 2026-01-21 `Advanced, but minimalistic Next.js and Apollo starter`
 * [Next.js Leaflet Starter](https://github.com/colbyfayock/next-leaflet-starter) ⭐ 198 | 🐛 4 | 🌐 JavaScript | 📅 2023-11-03 - [demo](https://next-leaflet-starter.netlify.app/) `A Next.js starter with Leafet to quickly build React apps with a map!`
@@ -319,9 +319,9 @@
 
 ## miscellaneous
 
-* [next-auth](https://github.com/nextauthjs/next-auth) ⭐ 28,393 | 🐛 610 | 🌐 TypeScript | 📅 2026-07-22 - [website](https://next-auth.js.org/) `Authentication for Next.js`
+* [next-auth](https://github.com/nextauthjs/next-auth) ⭐ 28,392 | 🐛 612 | 🌐 TypeScript | 📅 2026-07-22 - [website](https://next-auth.js.org/) `Authentication for Next.js`
 * [Serverless Next.js Component](https://github.com/serverless-nextjs/serverless-next.js) ⚠️ Archived - `Deploy your Next.js apps on AWS Lambda@Edge via Serverless Components`
-* [iron-session](https://github.com/vvo/iron-session) ⭐ 4,157 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-26 - [documentation](https://nextjs.org/docs/authentication)
+* [iron-session](https://github.com/vvo/iron-session) ⭐ 4,158 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-26 - [documentation](https://nextjs.org/docs/authentication)
 * [next-redux-wrapper](https://github.com/kirill-konshin/next-redux-wrapper) ⭐ 2,673 | 🐛 58 | 🌐 TypeScript | 📅 2023-08-22 - `Redux Wrapper for Next.js`
 * [nookies](https://github.com/maticzav/nookies) ⭐ 2,353 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-22 - `A set of cookie helpers for Next.js`
 * [next-connect](https://github.com/hoangvvo/next-connect) ⭐ 1,649 | 🐛 43 | 🌐 TypeScript | 📅 2024-02-15 - `The TypeScript-ready, minimal router and middleware layer for Next.js, Micro, Vercel, or Node.js http/http2`
@@ -381,4 +381,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
